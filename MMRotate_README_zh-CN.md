@@ -185,7 +185,7 @@ MMRotate 是一款由不同学校和公司共同贡献的开源项目。我们�
 
 ## 许可证
 
-该项目采用 [Apache 2.0 license](LICENSE) 开源协议。
+该项目采用 [Apache 2.0 license](THIRD-PARTY-APACHE-2.0.txt) 开源协议。
 
 ## OpenMMLab的其他项目
 
