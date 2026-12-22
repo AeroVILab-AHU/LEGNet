@@ -148,5 +148,5 @@ author = {Wei Lu and Hui-Dong Li and Chao Wang and Si-Bao Chen and Chris H.Q. Di
 
 
 ## License
-Licensed under a [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/) for Non-commercial use only. 
-Any commercial use should get formal permission first.
+
+Original work in this repository is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party code, data, and other materials remain subject to their respective licenses. See the [Apache 2.0 license](THIRD-PARTY-APACHE-2.0.txt) for components distributed under those terms.
